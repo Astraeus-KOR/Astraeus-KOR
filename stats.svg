@@ -27,13 +27,13 @@
 <text x="612" y="137" font-size="13" fill="#9AA2B4" text-anchor="end" class="m">2026-12-18</text>
 <line x1="28" y1="160" x2="612" y2="160" stroke="#24314F"/>
 <text x="28" y="193" font-size="15" font-weight="600" fill="#EEEAE0" class="m">project U</text>
-<text x="196" y="193" font-size="15" font-weight="600" fill="#EEEAE0" text-anchor="end">299</text>
-<rect x="214.0" y="180" width="61.8" height="12" fill="#F6E7C1"/>
-<text x="244.9" y="207" font-size="11" fill="#9AA2B4" text-anchor="middle">22%</text>
-<rect x="275.8" y="180" width="102.1" height="12" fill="#E2C079"/>
-<text x="326.8" y="207" font-size="11" fill="#9AA2B4" text-anchor="middle">36%</text>
-<rect x="377.9" y="180" width="116.1" height="12" fill="#6F86C6"/>
-<text x="435.9" y="207" font-size="11" fill="#9AA2B4" text-anchor="middle">41%</text>
+<text x="196" y="193" font-size="15" font-weight="600" fill="#EEEAE0" text-anchor="end">302</text>
+<rect x="214.0" y="180" width="61.2" height="12" fill="#F6E7C1"/>
+<text x="244.6" y="207" font-size="11" fill="#9AA2B4" text-anchor="middle">22%</text>
+<rect x="275.2" y="180" width="103.8" height="12" fill="#E2C079"/>
+<text x="327.1" y="207" font-size="11" fill="#9AA2B4" text-anchor="middle">37%</text>
+<rect x="379.0" y="180" width="115.0" height="12" fill="#6F86C6"/>
+<text x="436.5" y="207" font-size="11" fill="#9AA2B4" text-anchor="middle">41%</text>
 <text x="612" y="193" font-size="13" fill="#9AA2B4" text-anchor="end" class="m">2026-12-19</text>
 <line x1="28" y1="216" x2="612" y2="216" stroke="#24314F"/>
 <text x="28" y="249" font-size="15" font-weight="600" fill="#EEEAE0" class="m">project S</text>
@@ -133,8 +133,8 @@
 <text x="377" y="399.5" font-size="9" fill="#EEEAE0" text-anchor="middle">11</text>
 <rect x="390" y="387" width="20" height="18" rx="3" fill="#E2C079" fill-opacity="0.39"/>
 <text x="400" y="399.5" font-size="9" fill="#EEEAE0" text-anchor="middle">11</text>
-<rect x="413" y="387" width="20" height="18" rx="3" fill="#E2C079" fill-opacity="0.41"/>
-<text x="423" y="399.5" font-size="9" fill="#EEEAE0" text-anchor="middle">12</text>
+<rect x="413" y="387" width="20" height="18" rx="3" fill="#E2C079" fill-opacity="0.48"/>
+<text x="423" y="399.5" font-size="9" fill="#EEEAE0" text-anchor="middle">15</text>
 <rect x="275" y="408" width="20" height="18" rx="3" fill="#6F86C6" fill-opacity="0.30"/>
 <text x="285" y="420.5" font-size="9" fill="#EEEAE0" text-anchor="middle">7</text>
 <rect x="298" y="408" width="20" height="18" rx="3" fill="#6F86C6" fill-opacity="0.98"/>
